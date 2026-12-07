@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>QR Generator | tools.eliana.lol</title>
+  <title>QR Generator</title>
   <link rel="stylesheet" href="../global.css" />
   <link rel="icon" type="image/x-icon" href="../favicon.svg" />
   <style>
@@ -23,7 +23,7 @@
 <body>
   <nav>
     <div class="left"><a href="../index.html">home</a> | <a href="../extra.html">extra</a> | <a href="../credits.html">credits</a> | <a href="../changelog.html">logs</a></div>
-    <div class="right"><button id="theme-toggle">[theme]</button> | <a href="https://eliana.lol">site</a></div>
+    <div class="right"><button id="theme-toggle">[theme]</button> | <a href="https://glosse.me">site</a></div>
   </nav>
   <main>
     <h1>QR Generator</h1>
@@ -41,7 +41,7 @@
       </div>
       <div>
         <label>Content</label>
-        <textarea id="qr-input" rows="4" oninput="debounce()" placeholder="https://eliana.lol"></textarea>
+        <textarea id="qr-input" rows="4" oninput="debounce()" placeholder="https://glosse.me"></textarea>
       </div>
       <div class="row">
         <div class="control-group">
@@ -80,7 +80,7 @@
 
     let qr = null;
     const presets = {
-      url: 'https://eliana.lol',
+      url: 'https://glosse.me',
       email: 'mailto:hello@example.com?subject=Hi',
       wifi: 'WIFI:T:WPA;S:NetworkName;P:Password;;',
       tel: 'tel:+15551234567',
@@ -90,7 +90,7 @@
     function setPreset(key) { document.getElementById('qr-input').value = presets[key]; generate(); }
 
     function generate() {
-      const text = document.getElementById('qr-input').value.trim() || 'https://eliana.lol';
+      const text = document.getElementById('qr-input').value.trim() || 'https://glosse.me';
       const size = parseInt(document.getElementById('qr-size').value);
       const fg = document.getElementById('fg-color').value;
       const bg = document.getElementById('bg-color').value;
